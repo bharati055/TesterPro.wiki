@@ -18,6 +18,17 @@
 3. should run from commandline
 
 **AutoGen Utility**
+1. Segregate project:
+> BaseUtils
+> CommonUtils
+> DriverUtils
+> UIUtils
+> APIUtils
+> > ChromeDrive
+> > FireFoxDrive
+> > EdgeDrive
+
+**AutoGen Utility**
 1. Using .ui file generate >> Page and tester classes.
 2. Using .api file generate >> Page and tester classes.
 3. Using .feature file generate >> step definition classes.
