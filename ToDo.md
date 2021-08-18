@@ -17,8 +17,7 @@
 2. Runner file to merge TestRunner and envParam configurations.
 3. should run from commandline
 
-**AutoGen Utility**
-Segregate project:
+**Utilities**
 1. BaseUtils
 2. CommonUtils
 3. UIUtils
@@ -28,7 +27,7 @@ Segregate project:
 7. FireFoxDriveUtils
 8. EdgeDriveUtils
 
-**AutoGen Utility**
+**AutoGen Jar**
 1. Using .ui file generate >> Page and tester classes.
 2. Using .api file generate >> Page and tester classes.
 3. Using .feature file generate >> step definition classes.
